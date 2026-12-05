@@ -1,0 +1,113 @@
+{
+  "version": "1.5.0",
+  "texts": {
+    "en": {
+      "title": "What's new in TwoTicks 1.5.0",
+      "items": [
+        "A new “CC” button at the end of WhatsApp’s own message box copies your next message, or every message you send in that chat, to up to five people or groups: visible (CC), named in a line “CC: …” under your message, or blind (BCC), named nowhere. Each copy goes five seconds after your message, as a message of its own that starts with “To: …”, and “Undo” keeps it back.",
+        "The Direct message tool is now “Write a message: To, CC, BCC”: write to a contact, a group or a number you have not saved, and add copies to chats or numbers.",
+        "AI programs connected through “Connection (MCP)” can ask for copies too; in the confirmation every copy has a box of its own, so you can leave any out. Messages you confirm one at a time now have a ceiling of 150 in 24 hours, copies included.",
+        "No new permission is needed. TwoTicks MCP 1.1.3 carries the new tool descriptions; updating it is optional."
+      ]
+    },
+    "tr": {
+      "title": "TwoTicks 1.5.0 ile gelen yenilikler",
+      "items": [
+        "WhatsApp'ın kendi yazma kutusunun sonundaki yeni “CC” düğmesi, sonraki mesajınızı ya da o sohbette gönderdiğiniz her mesajı en çok beş kişiye ya da gruba kopyalar: görünür (CC) kopyalar mesajınızın altındaki “CC: …” satırında adlarıyla yer alır, gizli (BCC) kopyaların adı hiçbir yerde geçmez. Her kopya, mesajınızdan beş saniye sonra “Kime: …” ile başlayan ayrı bir mesaj olarak gider; “Geri al” bu sürede kopyaları durdurur.",
+        "Direkt mesaj aracı artık “Mesaj yaz: Kime, CC, BCC”: kayıtlı bir kişiye, bir gruba ya da kaydetmediğiniz bir numaraya yazın, sohbetlere ya da numaralara kopya ekleyin.",
+        "“Bağlantı (MCP)” üzerinden bağlanan yapay zekâ programları da kopya isteyebilir; onayda her kopyanın kendi kutusu vardır, istemediğinizi dışarıda bırakırsınız. Tek tek onayladığınız mesajların tavanı artık kopyalarla birlikte 24 saatte 150.",
+        "Yeni bir izin gerekmez. TwoTicks MCP 1.1.3 yeni araç açıklamalarını taşır; güncellemek isteğe bağlıdır."
+      ]
+    },
+    "de": {
+      "title": "Neu in TwoTicks 1.5.0",
+      "items": [
+        "Eine neue Schaltfläche „CC“ am Ende von WhatsApps eigenem Nachrichtenfeld kopiert Ihre nächste Nachricht oder jede Nachricht, die Sie in diesem Chat senden, an bis zu fünf Personen oder Gruppen: sichtbar (CC), genannt in einer Zeile „CC: …“ unter Ihrer Nachricht, oder blind (BCC), nirgends genannt. Jede Kopie geht fünf Sekunden nach Ihrer Nachricht als eigene Nachricht hinaus, die mit „An: …“ beginnt; „Rückgängig“ hält sie in dieser Zeit zurück.",
+        "Das Werkzeug Direktnachricht heißt jetzt „Nachricht schreiben: An, CC, BCC“: Schreiben Sie einem Kontakt, einer Gruppe oder einer nicht gespeicherten Nummer und fügen Sie Kopien an Chats oder Nummern hinzu.",
+        "KI-Programme, die über „Verbindung (MCP)“ verbunden sind, können ebenfalls Kopien anfordern; in der Bestätigung hat jede Kopie ein eigenes Kästchen, sodass Sie einzelne weglassen können. Nachrichten, die Sie einzeln bestätigen, haben jetzt eine Obergrenze von 150 in 24 Stunden, Kopien eingeschlossen.",
+        "Eine neue Berechtigung ist nicht nötig. TwoTicks MCP 1.1.3 enthält die neuen Werkzeugbeschreibungen; die Aktualisierung ist freiwillig."
+      ]
+    },
+    "es": {
+      "title": "Novedades de TwoTicks 1.5.0",
+      "items": [
+        "Un nuevo botón «CC» al final del cuadro de mensaje de WhatsApp copia tu próximo mensaje, o cada mensaje que envíes en ese chat, a hasta cinco personas o grupos: visibles (CC), nombrados en una línea «CC: …» debajo de tu mensaje, u ocultos (CCO), que no se nombran en ningún sitio. Cada copia sale cinco segundos después de tu mensaje, como un mensaje propio que empieza por «Para: …», y «Deshacer» la retiene.",
+        "La herramienta Mensaje directo es ahora «Escribir un mensaje: Para, CC, CCO»: escribe a un contacto, a un grupo o a un número que no has guardado, y añade copias a chats o números.",
+        "Los programas de IA conectados mediante «Conexión (MCP)» también pueden pedir copias; en la confirmación cada copia tiene su propia casilla, para que puedas dejar fuera las que quieras. Los mensajes que confirmas uno por uno tienen ahora un tope de 150 en 24 horas, copias incluidas.",
+        "No hace falta ningún permiso nuevo. TwoTicks MCP 1.1.3 trae las nuevas descripciones de las herramientas; actualizarlo es opcional."
+      ]
+    },
+    "fr": {
+      "title": "Nouveautés de TwoTicks 1.5.0",
+      "items": [
+        "Un nouveau bouton « CC » à la fin de la zone de saisie de WhatsApp copie votre prochain message, ou chaque message que vous envoyez dans cette discussion, vers cinq personnes ou groupes au plus : visibles (CC), nommés dans une ligne « CC : … » sous votre message, ou invisibles (CCI), nommés nulle part. Chaque copie part cinq secondes après votre message, comme un message à part qui commence par « À : … », et « Annuler » la retient.",
+        "L’outil Message direct s’appelle désormais « Écrire un message : À, CC, CCI » : écrivez à un contact, à un groupe ou à un numéro non enregistré, et ajoutez des copies vers des discussions ou des numéros.",
+        "Les programmes d’IA connectés via « Connexion (MCP) » peuvent aussi demander des copies ; dans la confirmation, chaque copie a sa propre case, pour écarter celles que vous voulez. Les messages que vous confirmez un par un ont désormais un plafond de 150 en 24 heures, copies comprises.",
+        "Aucune nouvelle autorisation n’est nécessaire. TwoTicks MCP 1.1.3 apporte les nouvelles descriptions des outils ; sa mise à jour est facultative."
+      ]
+    },
+    "it": {
+      "title": "Novità di TwoTicks 1.5.0",
+      "items": [
+        "Un nuovo pulsante «CC» alla fine della casella dei messaggi di WhatsApp copia il tuo prossimo messaggio, o ogni messaggio che invii in quella chat, a un massimo di cinque persone o gruppi: visibili (CC), nominati in una riga «CC: …» sotto il tuo messaggio, o nascosti (CCN), non nominati da nessuna parte. Ogni copia parte cinque secondi dopo il tuo messaggio, come messaggio a sé che inizia con «A: …», e «Annulla» la trattiene.",
+        "Lo strumento Messaggio diretto è ora «Scrivi un messaggio: A, CC, CCN»: scrivi a un contatto, a un gruppo o a un numero non salvato e aggiungi copie verso chat o numeri.",
+        "Anche i programmi di IA collegati tramite «Connessione (MCP)» possono chiedere copie; nella conferma ogni copia ha una casella propria, così puoi escludere quelle che vuoi. I messaggi che confermi uno alla volta hanno ora un limite di 150 in 24 ore, copie comprese.",
+        "Non serve alcuna nuova autorizzazione. TwoTicks MCP 1.1.3 porta le nuove descrizioni degli strumenti; aggiornarlo è facoltativo."
+      ]
+    },
+    "pt-BR": {
+      "title": "Novidades do TwoTicks 1.5.0",
+      "items": [
+        "Um novo botão “CC” no fim da caixa de mensagem do próprio WhatsApp copia a sua próxima mensagem, ou toda mensagem que você enviar naquela conversa, para até cinco pessoas ou grupos: visíveis (CC), citados em uma linha “CC: …” embaixo da sua mensagem, ou ocultos (CCO), não citados em lugar nenhum. Cada cópia sai cinco segundos depois da sua mensagem, como uma mensagem à parte que começa com “Para: …”, e “Desfazer” a segura.",
+        "A ferramenta Mensagem direta agora é “Escrever mensagem: Para, CC, CCO”: escreva para um contato, um grupo ou um número que você não salvou e acrescente cópias para conversas ou números.",
+        "Os programas de IA conectados por “Conexão (MCP)” também podem pedir cópias; na confirmação, cada cópia tem uma caixa própria, para você deixar de fora as que quiser. As mensagens que você confirma uma a uma agora têm um limite de 150 em 24 horas, cópias incluídas.",
+        "Nenhuma permissão nova é necessária. O TwoTicks MCP 1.1.3 traz as novas descrições das ferramentas; atualizá-lo é opcional."
+      ]
+    },
+    "pt-PT": {
+      "title": "Novidades do TwoTicks 1.5.0",
+      "items": [
+        "Um novo botão “CC” no fim da caixa de mensagem do próprio WhatsApp copia a sua próxima mensagem, ou todas as mensagens que enviar nessa conversa, para até cinco pessoas ou grupos: visíveis (CC), referidos numa linha “CC: …” por baixo da sua mensagem, ou ocultos (CCO), não referidos em lado nenhum. Cada cópia segue cinco segundos depois da sua mensagem, como uma mensagem à parte que começa com “Para: …”, e “Desfazer” retém-na.",
+        "A ferramenta Mensagem direta é agora “Escrever mensagem: Para, CC, CCO”: escreva a um contacto, a um grupo ou a um número que não guardou e acrescente cópias para conversas ou números.",
+        "Os programas de IA ligados através de “Conexão (MCP)” também podem pedir cópias; na confirmação, cada cópia tem uma caixa própria, para deixar de fora as que quiser. As mensagens que confirma uma a uma têm agora um limite de 150 em 24 horas, cópias incluídas.",
+        "Não é necessária nenhuma autorização nova. O TwoTicks MCP 1.1.3 traz as novas descrições das ferramentas; atualizá-lo é opcional."
+      ]
+    },
+    "ru": {
+      "title": "Что нового в TwoTicks 1.5.0",
+      "items": [
+        "Новая кнопка «CC» в конце поля сообщения самого WhatsApp копирует ваше следующее сообщение или каждое сообщение, которое вы отправляете в этом чате, не более чем пяти людям или группам: получатели видимой копии названы в строке «Копия: …» под вашим сообщением, получатели скрытой копии нигде не названы. Каждая копия уходит через пять секунд после вашего сообщения отдельным сообщением, которое начинается с «Кому: …», а «Отменить» её удерживает.",
+        "Инструмент «Сообщение на номер» теперь называется «Написать сообщение: кому, копия, скрытая копия»: напишите контакту, группе или несохранённому номеру и добавьте копии в чаты или на номера.",
+        "ИИ-программы, подключённые через «Подключение (MCP)», тоже могут запрашивать копии; в подтверждении у каждой копии своя отметка, и любую можно исключить. У сообщений, которые вы подтверждаете по одному, предел теперь 150 за 24 часа, включая копии.",
+        "Новое разрешение не требуется. TwoTicks MCP 1.1.3 содержит новые описания инструментов; обновлять его не обязательно."
+      ]
+    },
+    "ar": {
+      "title": "الجديد في TwoTicks 1.5.0",
+      "items": [
+        "زر «CC» جديد في نهاية مربع الرسالة في WhatsApp نفسه ينسخ رسالتك التالية، أو كل رسالة ترسلها في تلك الدردشة، إلى خمسة أشخاص أو مجموعات على الأكثر: نسخ مرئية يُذكر مستلموها في سطر «نسخة: …» تحت رسالتك، أو نسخ مخفية لا يُذكر مستلموها في أي مكان. تُرسل كل نسخة بعد رسالتك بخمس ثوانٍ كرسالة مستقلة تبدأ بـ«إلى: …»، و«تراجع» يوقفها خلال هذه المدة.",
+        "أداة «رسالة مباشرة» صارت «كتابة رسالة: إلى، نسخة، نسخة مخفية»: اكتب إلى جهة اتصال أو مجموعة أو رقم لم تحفظه، وأضف نسخًا إلى دردشات أو أرقام.",
+        "برامج الذكاء الاصطناعي المتصلة عبر «الاتصال (MCP)» تستطيع أيضًا أن تطلب نسخًا؛ وفي التأكيد لكل نسخة مربع خاص بها، فتستبعد ما تشاء. وللرسائل التي تؤكدها واحدة تلو الأخرى حدٌّ جديد: 150 في 24 ساعة، بما فيها النسخ.",
+        "لا حاجة إلى إذن جديد. يحمل TwoTicks MCP 1.1.3 أوصاف الأدوات الجديدة؛ وتحديثه اختياري."
+      ]
+    },
+    "hi": {
+      "title": "TwoTicks 1.5.0 में नया क्या है",
+      "items": [
+        "WhatsApp के अपने मैसेज बॉक्स के आखिर में नया “CC” बटन आपके अगले मैसेज को, या उस चैट में भेजे जाने वाले हर मैसेज को, ज़्यादा से ज़्यादा पाँच लोगों या ग्रुप को कॉपी करता है: दिखाई देने वाली कॉपी (CC) के नाम आपके मैसेज के नीचे “CC: …” लाइन में आते हैं, छिपी कॉपी (BCC) के नाम कहीं नहीं आते। हर कॉपी आपके मैसेज के पाँच सेकंड बाद एक अलग मैसेज के रूप में जाती है, जो “किसे: …” से शुरू होता है, और “वापस लें” उसे रोक देता है।",
+        "डायरेक्ट मैसेज टूल अब “मैसेज लिखें: किसे, CC, BCC” है: किसी संपर्क, ग्रुप या बिना सेव किए नंबर को लिखें, और चैट या नंबरों के लिए कॉपी जोड़ें।",
+        "“कनेक्शन (MCP)” के ज़रिए जुड़े एआई प्रोग्राम भी कॉपी माँग सकते हैं; पुष्टि में हर कॉपी का अपना बॉक्स होता है, ताकि आप जिसे चाहें छोड़ सकें। जिन मैसेज की पुष्टि आप एक-एक करके करते हैं, उनकी सीमा अब 24 घंटे में 150 है, कॉपी समेत।",
+        "कोई नई अनुमति नहीं चाहिए। TwoTicks MCP 1.1.3 में टूल के नए विवरण हैं; उसे अपडेट करना वैकल्पिक है।"
+      ]
+    },
+    "id": {
+      "title": "Yang baru di TwoTicks 1.5.0",
+      "items": [
+        "Tombol “CC” baru di ujung kotak pesan WhatsApp sendiri menyalin pesan Anda berikutnya, atau setiap pesan yang Anda kirim di chat itu, ke hingga lima orang atau grup: terlihat (CC), disebut dalam baris “CC: …” di bawah pesan Anda, atau tersembunyi (BCC), tidak disebut di mana pun. Setiap salinan terkirim lima detik setelah pesan Anda, sebagai pesan tersendiri yang diawali “Kepada: …”, dan “Urungkan” menahannya.",
+        "Alat Pesan langsung kini menjadi “Tulis pesan: Kepada, CC, BCC”: tulis ke kontak, grup, atau nomor yang belum Anda simpan, dan tambahkan salinan ke chat atau nomor.",
+        "Program AI yang terhubung melalui “Koneksi (MCP)” juga dapat meminta salinan; dalam konfirmasi setiap salinan punya kotak sendiri, sehingga Anda dapat mengecualikan yang mana pun. Pesan yang Anda konfirmasi satu per satu kini punya batas 150 dalam 24 jam, termasuk salinan.",
+        "Tidak perlu izin baru. TwoTicks MCP 1.1.3 membawa deskripsi alat yang baru; memperbaruinya tidak wajib."
+      ]
+    }
+  }
+}
