@@ -1,6 +1,6 @@
 {
-  "read": "2026-11-26",
-  "extensionVersion": "1.4.1",
+  "read": "2026-12-06",
+  "extensionVersion": "1.5.0",
   "tools": [
     {
       "slug": "privacy-screen",
@@ -83,8 +83,8 @@
         "hint": "Also sends when WhatsApp Web is closed, as long as Chrome is running: TwoTicks then opens it in a minimised window shortly before the time and closes it after sending. A time missed while Chrome was closed is not sent late; it shows as “Missed”, and a repeating message waits for the next time. While WhatsApp Web is locked with its own screen lock, nothing is sent."
       },
       "direct-message": {
-        "title": "Message without saving the number",
-        "desc": "Open a chat or send a message without adding the number to your contacts, for couriers, services or one-off conversations.",
+        "title": "Write a message: To, CC, BCC",
+        "desc": "Write to a saved contact, a group or a number that is not in your contacts; copy it with CC and BCC as in e-mail if you like.",
         "hint": "You can leave out the country code; the national prefix (a leading 0, or 8 in Russia and Kazakhstan, 06 in Hungary) is removed automatically."
       },
       "compliments": {
@@ -140,8 +140,8 @@
         "hint": "Gesendet wird auch bei geschlossenem WhatsApp Web, solange Chrome läuft: TwoTicks öffnet es dann kurz vor dem Termin in einem minimierten Fenster und schließt es nach dem Senden wieder. Ein Termin, der verstreicht, während Chrome geschlossen ist, wird nicht nachträglich gesendet; er erscheint als „Verpasst“, und eine wiederkehrende Nachricht wartet auf den nächsten. Solange WhatsApp Web mit seiner eigenen Bildschirmsperre gesperrt ist, wird nichts gesendet."
       },
       "direct-message": {
-        "title": "Schreiben, ohne die Nummer zu speichern",
-        "desc": "Öffnen Sie einen Chat oder senden Sie eine Nachricht, ohne die Nummer in Ihre Kontakte aufzunehmen, etwa für Kuriere, Dienstleister oder einmalige Gespräche.",
+        "title": "Nachricht schreiben: An, CC, BCC",
+        "desc": "Schreiben Sie einem gespeicherten Kontakt, einer Gruppe oder einer Nummer, die nicht in Ihren Kontakten ist; auf Wunsch mit CC und BCC wie bei E-Mails.",
         "hint": "Sie können die Ländervorwahl weglassen; die nationale Vorwahl (eine führende 0, in Russland und Kasachstan 8, in Ungarn 06) wird automatisch entfernt."
       },
       "compliments": {
@@ -197,8 +197,8 @@
         "hint": "También se envía con WhatsApp Web cerrado, siempre que Chrome esté abierto: TwoTicks lo abre en una ventana minimizada poco antes de la hora y la cierra después de enviar. Una hora que pasa con Chrome cerrado no se envía con retraso; aparece como «Perdido», y un mensaje que se repite espera a la siguiente. Mientras WhatsApp Web esté bloqueado con su propio bloqueo de pantalla, no se envía nada."
       },
       "direct-message": {
-        "title": "Escribir sin guardar el número",
-        "desc": "Abre un chat o envía un mensaje sin añadir el número a tus contactos, para repartidores, servicios o conversaciones puntuales.",
+        "title": "Escribir un mensaje: Para, CC, CCO",
+        "desc": "Escribe a un contacto guardado, a un grupo o a un número que no está en tus contactos; si quieres, con CC y CCO, como en el correo.",
         "hint": "Puedes omitir el prefijo del país; el prefijo nacional (un 0 inicial, o 8 en Rusia y Kazajistán, 06 en Hungría) se quita automáticamente."
       },
       "compliments": {
@@ -254,8 +254,8 @@
         "hint": "L’envoi se fait aussi quand WhatsApp Web est fermé, tant que Chrome est ouvert : TwoTicks l’ouvre alors dans une fenêtre réduite peu avant l’heure et la ferme après l’envoi. Une échéance passée pendant que Chrome était fermé n’est pas envoyée en retard ; elle apparaît comme « Manqué », et un message récurrent attend la suivante. Tant que WhatsApp Web est verrouillé par son propre verrouillage de l’écran, rien n’est envoyé."
       },
       "direct-message": {
-        "title": "Écrire sans enregistrer le numéro",
-        "desc": "Ouvrez une discussion ou envoyez un message sans ajouter le numéro à vos contacts, pour les livreurs, les services ou les échanges ponctuels.",
+        "title": "Écrire un message : À, CC, CCI",
+        "desc": "Écrivez à un contact enregistré, à un groupe ou à un numéro absent de vos contacts ; si vous le souhaitez, avec CC et CCI comme dans un e-mail.",
         "hint": "Vous pouvez omettre l’indicatif du pays ; le préfixe national (un 0 initial, ou 8 en Russie et au Kazakhstan, 06 en Hongrie) est retiré automatiquement."
       },
       "compliments": {
@@ -311,8 +311,8 @@
         "hint": "Invia anche con WhatsApp Web chiuso, purché Chrome sia aperto: TwoTicks lo apre in una finestra ridotta a icona poco prima dell’orario e la chiude dopo l’invio. Un orario passato a Chrome chiuso non viene inviato in ritardo; compare come «Saltato» e un messaggio ricorrente aspetta il successivo. Finché WhatsApp Web è bloccato dal suo blocco schermo, non viene inviato nulla."
       },
       "direct-message": {
-        "title": "Scrivi senza salvare il numero",
-        "desc": "Apri una chat o invia un messaggio senza aggiungere il numero ai tuoi contatti, per corrieri, servizi o conversazioni occasionali.",
+        "title": "Scrivi un messaggio: A, CC, CCN",
+        "desc": "Scrivi a un contatto salvato, a un gruppo o a un numero che non è nei tuoi contatti; se vuoi, con CC e CCN come nelle e-mail.",
         "hint": "Puoi omettere il prefisso del paese; il prefisso nazionale (uno 0 iniziale, oppure 8 in Russia e Kazakistan, 06 in Ungheria) viene tolto automaticamente."
       },
       "compliments": {
@@ -368,8 +368,8 @@
         "hint": "Também envia com o WhatsApp Web fechado, desde que o Chrome esteja aberto: o TwoTicks o abre numa janela minimizada pouco antes do horário e a fecha depois de enviar. Um horário perdido com o Chrome fechado não é enviado com atraso; ele aparece como “Perdida”, e uma mensagem recorrente espera o próximo. Enquanto o WhatsApp Web estiver bloqueado pelo próprio bloqueio de tela, nada é enviado."
       },
       "direct-message": {
-        "title": "Conversar sem salvar o número",
-        "desc": "Abra uma conversa ou envie uma mensagem sem adicionar o número aos seus contatos, para entregadores, serviços ou conversas pontuais.",
+        "title": "Escrever mensagem: Para, CC, CCO",
+        "desc": "Escreva para um contato salvo, um grupo ou um número que não está nos seus contatos; se quiser, com CC e CCO, como no e-mail.",
         "hint": "Você pode omitir o código do país; o prefixo nacional (um 0 inicial, ou 8 na Rússia e no Cazaquistão, 06 na Hungria) é removido automaticamente."
       },
       "compliments": {
@@ -425,8 +425,8 @@
         "hint": "Também envia com o WhatsApp Web fechado, desde que o Chrome esteja aberto: o TwoTicks o abre numa janela minimizada pouco antes do horário e a fecha depois de enviar. Um horário perdido com o Chrome fechado não é enviado com atraso; ele aparece como “Perdida”, e uma mensagem recorrente espera o próximo. Enquanto o WhatsApp Web estiver bloqueado pelo próprio bloqueio de tela, nada é enviado."
       },
       "direct-message": {
-        "title": "Conversar sem salvar o número",
-        "desc": "Abra uma conversa ou envie uma mensagem sem adicionar o número aos seus contatos, para entregadores, serviços ou conversas pontuais.",
+        "title": "Escrever mensagem: Para, CC, CCO",
+        "desc": "Escreva para um contato salvo, um grupo ou um número que não está nos seus contatos; se quiser, com CC e CCO, como no e-mail.",
         "hint": "Você pode omitir o código do país; o prefixo nacional (um 0 inicial, ou 8 na Rússia e no Cazaquistão, 06 na Hungria) é removido automaticamente."
       },
       "compliments": {
@@ -482,8 +482,8 @@
         "hint": "WhatsApp Web kapalıyken de gönderilir, yeter ki Chrome açık olsun: TwoTicks zamandan kısa süre önce onu küçültülmüş bir pencerede açar ve gönderdikten sonra kapatır. Chrome kapalıyken kaçırılan bir zaman geç gönderilmez; listede “Kaçırıldı” olarak görünür ve tekrarlanan bir mesaj bir sonrakini bekler. WhatsApp Web kendi ekran kilidiyle kilitliyken hiçbir şey gönderilmez."
       },
       "direct-message": {
-        "title": "Rehbere kaydetmeden yaz",
-        "desc": "Kurye, servis ya da tek seferlik görüşmeler için numarayı rehberinize eklemeden sohbet açın veya mesaj gönderin.",
+        "title": "Mesaj yaz: Kime, CC, BCC",
+        "desc": "Kayıtlı bir kişiye, bir gruba ya da rehberinizde olmayan bir numaraya yazın; isterseniz e-postadaki gibi CC ve BCC ile kopyalayın.",
         "hint": "Ülke kodu olmadan da yazabilirsiniz; ulusal ön ek (baştaki 0, Rusya ve Kazakistan’da 8, Macaristan’da 06) otomatik atılır."
       },
       "compliments": {
@@ -539,8 +539,8 @@
         "hint": "Сообщения отправляются и при закрытом WhatsApp Web, если Chrome запущен: незадолго до назначенного времени TwoTicks открывает его в свёрнутом окне и закрывает окно после отправки. Время, пропущенное, пока Chrome был закрыт, не отправляется с опозданием — в списке оно отмечено как «Пропущено», а повторяющееся сообщение ждёт следующего раза. Пока WhatsApp Web заблокирован собственной блокировкой экрана, ничего не отправляется."
       },
       "direct-message": {
-        "title": "Написать без сохранения номера",
-        "desc": "Откройте чат или отправьте сообщение, не добавляя номер в контакты, — для курьеров, сервисов или разовых разговоров.",
+        "title": "Написать сообщение: кому, копия, скрытая копия",
+        "desc": "Напишите сохранённому контакту, группе или номеру, которого нет в ваших контактах; при желании с копией и скрытой копией, как в электронной почте.",
         "hint": "Код страны можно не указывать; национальный префикс (0 в начале, 8 в России и Казахстане, 06 в Венгрии) убирается автоматически."
       },
       "compliments": {
@@ -596,8 +596,8 @@
         "hint": "يتم الإرسال أيضًا عندما يكون WhatsApp Web مغلقًا، ما دام Chrome يعمل: يفتحه TwoTicks في نافذة مصغّرة قبل الموعد بقليل ويغلقها بعد الإرسال. أما الموعد الذي يفوت أثناء إغلاق Chrome فلا يُرسل متأخرًا، ويظهر في القائمة بحالة «فائتة»، وتنتظر الرسالة المتكررة الموعد التالي. لا يُرسل أي شيء ما دام WhatsApp Web مقفلًا بقفل الشاشة الخاص به."
       },
       "direct-message": {
-        "title": "مراسلة دون حفظ الرقم",
-        "desc": "افتح دردشة أو أرسل رسالة دون إضافة الرقم إلى جهات اتصالك، لمندوبي التوصيل أو مقدمي الخدمات أو الدردشات العابرة.",
+        "title": "كتابة رسالة: إلى، نسخة، نسخة مخفية",
+        "desc": "اكتب إلى جهة اتصال محفوظة أو مجموعة أو رقم غير موجود في جهات اتصالك؛ ومع نسخة ونسخة مخفية كما في البريد الإلكتروني إن أردت.",
         "hint": "يمكنك حذف رمز الدولة؛ تُحذف البادئة الوطنية تلقائيًا (0 في البداية، أو 8 في روسيا وكازاخستان، و06 في المجر)."
       },
       "compliments": {
@@ -653,8 +653,8 @@
         "hint": "WhatsApp Web बंद होने पर भी मैसेज भेजे जाते हैं, बशर्ते Chrome चल रहा हो: समय से थोड़ा पहले TwoTicks उसे छोटी की गई विंडो में खोलता है और भेजने के बाद बंद कर देता है। Chrome बंद रहने के दौरान छूटा समय देर से नहीं भेजा जाता; वह लिस्ट में “छूट गया” दिखता है, और दोहराया जाने वाला मैसेज अगले समय का इंतज़ार करता है। जब तक WhatsApp Web अपने स्क्रीन लॉक से लॉक है, कुछ भी नहीं भेजा जाता।"
       },
       "direct-message": {
-        "title": "नंबर सेव किए बिना मैसेज करें",
-        "desc": "नंबर को संपर्कों में जोड़े बिना चैट खोलें या मैसेज भेजें; कूरियर, सर्विस या एक बार की बातचीत के लिए।",
+        "title": "मैसेज लिखें: किसे, CC, BCC",
+        "desc": "किसी सेव किए गए संपर्क, ग्रुप या ऐसे नंबर को लिखें जो आपके संपर्कों में नहीं है; चाहें तो ईमेल की तरह CC और BCC के साथ।",
         "hint": "आप देश का कोड छोड़ सकते हैं; राष्ट्रीय प्रीफ़िक्स (शुरू का 0, या रूस और कज़ाख़स्तान में 8, हंगरी में 06) अपने-आप हटा दिया जाता है।"
       },
       "compliments": {
@@ -710,8 +710,8 @@
         "hint": "Pesan juga dikirim saat WhatsApp Web tertutup, asalkan Chrome berjalan: sesaat sebelum waktunya, TwoTicks membukanya di jendela yang diminimalkan dan menutupnya lagi setelah mengirim. Waktu yang terlewat saat Chrome tertutup tidak dikirim terlambat; pesan ditandai “Terlewat”, dan pesan berulang menunggu jadwal berikutnya. Selama WhatsApp Web terkunci oleh kunci layarnya sendiri, tidak ada yang dikirim."
       },
       "direct-message": {
-        "title": "Kirim pesan tanpa menyimpan nomor",
-        "desc": "Buka chat atau kirim pesan tanpa menambahkan nomor ke kontak Anda, cocok untuk kurir, layanan, atau percakapan sekali saja.",
+        "title": "Tulis pesan: Kepada, CC, BCC",
+        "desc": "Tulis ke kontak tersimpan, grup, atau nomor yang tidak ada di kontak Anda; jika mau, dengan CC dan BCC seperti di email.",
         "hint": "Kode negara boleh dihilangkan; awalan nasional (0 di depan, atau 8 di Rusia dan Kazakhstan, 06 di Hungaria) dihapus otomatis."
       },
       "compliments": {

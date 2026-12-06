@@ -1,6 +1,6 @@
 {
-  "read": "2026-11-26",
-  "extensionVersion": "1.4.1",
+  "read": "2026-12-06",
+  "extensionVersion": "1.5.0",
   "films": [
     {
       "n": "01",
@@ -66,7 +66,7 @@
       "n": "09",
       "yt": "BJ1YCNMrESA",
       "s": 106,
-      "title": "Message without saving the number"
+      "title": "Write a message: To, CC, BCC"
     },
     {
       "n": "10",
