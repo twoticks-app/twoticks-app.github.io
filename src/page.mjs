@@ -647,7 +647,7 @@ ${body}
   const steps = [
     step(1, `<p>${T('mcp.step1.text')}</p>${code(m.install)}<p>${T('mcp.step1.npx', { ask: '<code dir="ltr" lang="en">Ok to proceed?</code>', y: '<kbd dir="ltr">y</kbd>' })}</p><p>${T('mcp.step1.after')}</p><p>${T('mcp.step1.opens', { tab: say(w.tab) })}</p><p class="mcp-small">${T('mcp.step1.ps', { npxcmd: '<code>npx.cmd</code>', npx: '<code>npx</code>' })}</p>`),
     step(2, `<p>${T('mcp.step2.text', { tab: say(w.tab), agree: say(w.agreeConnect), permission: chip('nativeMessaging'), allowChrome: chip('allow') })}</p>${m.interim ? `<p class="mcp-small">${T('mcp.step2.old', { old: esc(m.minVersion), on: say(w.on), agree: say(w.agree) })}</p>` : ''}`),
-    step(3, `<p>${T('mcp.step3.text')}</p><ul class="mcp-asks">${[1, 2, 3, 4, 5].map((n) => `<li>${T(`mcp.ask${n}`)}</li>`).join('')}</ul><p>${T('mcp.step3.other', { allow: say(w.allow) })}</p>`),
+    step(3, `<p>${T('mcp.step3.text')}</p><ul class="mcp-asks">${[1, 2, 3, 4, 5, 6].map((n) => `<li>${T(`mcp.ask${n}`)}</li>`).join('')}</ul><p>${T('mcp.step3.other', { allow: say(w.allow) })}</p>`),
   ].join('\n');
   // For Claude Code users: where the install command puts the server, a new session, Claude Code's own question,
   // the confirmation on WhatsApp Web when Claude Code's panel in VS Code shows no forms, and what to do when the install
@@ -741,6 +741,7 @@ ${groups}
         </div>`)}
 ${section('mcp-confirm', T('mcp.confirmTitle'), `        <p>${T('mcp.confirm1', { confirmHere: say(w.confirmHere) })}</p>
         <p>${T('mcp.confirm4')}</p>
+        <p>${T('mcp.confirm6')}</p>
         <p>${T('mcp.confirm5')}</p>
         <p>${T('mcp.confirm2')}</p>
         <p>${T('mcp.confirm3')}</p>`)}
