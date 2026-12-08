@@ -1,0 +1,101 @@
+{
+  "version": "1.5.1",
+  "texts": {
+    "en": {
+      "title": "What's new in TwoTicks 1.5.1",
+      "items": [
+        "A new film, “CC and BCC”, shows step by step how to send copies of a message to other chats. It is under “Video tutorials” at the foot of the tool list, and in the settings under “Help and documents”.",
+        "AI services stop offering older models from time to time; OpenAI retired several of them on 11 December 2026. If the model you chose for the “AI assistant” is no longer offered, the settings now show it at the top of the list, under “No longer offered”, with a note to choose another. After a request fails for this reason, TwoTicks fetches the service’s current list of models the next time you open the settings.",
+        "No new permission is needed, and TwoTicks MCP needs no update."
+      ]
+    },
+    "tr": {
+      "title": "TwoTicks 1.5.1 ile gelen yenilikler",
+      "items": [
+        "“CC ve BCC” adlı yeni bir film, bir mesajın kopyalarını başka sohbetlere nasıl göndereceğinizi adım adım gösterir. Araç listesinin en altındaki “Video eğitimleri” bölümünde ve ayarlarda “Yardım ve belgeler” altında bulunur.",
+        "Yapay zekâ hizmetleri zaman zaman eski modelleri sunmayı bırakır; OpenAI bunlardan birkaçını 11 Aralık 2026'da kaldırdı. “Yapay zekâ asistanı” için seçtiğiniz model artık sunulmuyorsa, ayarlar onu listenin en üstünde, “Artık sunulmuyor” başlığı altında gösterir ve başka bir model seçmenizi söyler. Bir istek bu yüzden başarısız olduğunda TwoTicks, ayarları bir sonraki açışınızda hizmetin güncel model listesini alır.",
+        "Yeni bir izin gerekmez; TwoTicks MCP'yi güncellemeniz de gerekmez."
+      ]
+    },
+    "de": {
+      "title": "Neu in TwoTicks 1.5.1",
+      "items": [
+        "Ein neuer Film, „CC und BCC“, zeigt Schritt für Schritt, wie Sie Kopien einer Nachricht an andere Chats senden. Er steht unter „Video-Anleitungen“ am Ende der Werkzeugliste und in den Einstellungen unter „Hilfe und Dokumente“.",
+        "KI-Dienste stellen von Zeit zu Zeit ältere Modelle ein; OpenAI hat am 11. Dezember 2026 mehrere davon aus dem Angebot genommen. Wird das Modell, das Sie im Bereich „KI-Assistent“ gewählt haben, nicht mehr angeboten, zeigen die Einstellungen es jetzt ganz oben in der Liste unter „Wird nicht mehr angeboten“, mit dem Hinweis, ein anderes zu wählen. Ist eine Anfrage aus diesem Grund fehlgeschlagen, ruft TwoTicks beim nächsten Öffnen der Einstellungen die aktuelle Modellliste des Dienstes ab.",
+        "Eine neue Berechtigung ist nicht nötig, und TwoTicks MCP muss nicht aktualisiert werden."
+      ]
+    },
+    "es": {
+      "title": "Novedades de TwoTicks 1.5.1",
+      "items": [
+        "Un nuevo vídeo, «CC y CCO», muestra paso a paso cómo enviar copias de un mensaje a otros chats. Está en «Videotutoriales», al final de la lista de herramientas, y en los ajustes, en «Ayuda y documentos».",
+        "Los servicios de IA dejan de ofrecer modelos antiguos de vez en cuando; OpenAI retiró varios de ellos el 11 de diciembre de 2026. Si el modelo que elegiste para el «Asistente de IA» ya no se ofrece, los ajustes lo muestran ahora al principio de la lista, en «Ya no está disponible», con una nota para que elijas otro. Si una solicitud falla por este motivo, TwoTicks obtiene la lista actual de modelos del servicio la próxima vez que abras los ajustes.",
+        "No hace falta ningún permiso nuevo ni actualizar TwoTicks MCP."
+      ]
+    },
+    "fr": {
+      "title": "Nouveautés de TwoTicks 1.5.1",
+      "items": [
+        "Un nouveau film, « CC et CCI », montre pas à pas comment envoyer des copies d’un message vers d’autres discussions. Il se trouve dans « Tutoriels vidéo », au bas de la liste des outils, et dans les paramètres, sous « Aide et documents ».",
+        "Les services d’IA cessent de temps à autre de proposer d’anciens modèles ; OpenAI en a retiré plusieurs le 11 décembre 2026. Si le modèle choisi pour l’« Assistant IA » n’est plus proposé, les paramètres l’affichent désormais en haut de la liste, sous « N’est plus proposé », avec une note vous invitant à en choisir un autre. Lorsqu’une requête échoue pour cette raison, TwoTicks récupère la liste actuelle des modèles du service la prochaine fois que vous ouvrirez les paramètres.",
+        "Aucune nouvelle autorisation n’est nécessaire, et TwoTicks MCP n’a pas besoin d’être mis à jour."
+      ]
+    },
+    "it": {
+      "title": "Novità di TwoTicks 1.5.1",
+      "items": [
+        "Un nuovo video, «CC e CCN», mostra passo dopo passo come inviare copie di un messaggio ad altre chat. Si trova in «Video tutorial», in fondo all’elenco degli strumenti, e nelle impostazioni, in «Aiuto e documenti».",
+        "Di tanto in tanto i servizi di IA smettono di offrire i modelli più vecchi; OpenAI ne ha ritirati diversi l’11 dicembre 2026. Se il modello che hai scelto per l’«Assistente IA» non è più offerto, le impostazioni ora lo mostrano in cima all’elenco, sotto «Non più disponibile», con un avviso che invita a sceglierne un altro. Se una richiesta non va a buon fine per questo motivo, TwoTicks recupera l’elenco aggiornato dei modelli del servizio la prossima volta che apri le impostazioni.",
+        "Non serve alcuna nuova autorizzazione e non occorre aggiornare TwoTicks MCP."
+      ]
+    },
+    "pt-BR": {
+      "title": "Novidades do TwoTicks 1.5.1",
+      "items": [
+        "Um novo vídeo, “CC e CCO”, mostra passo a passo como enviar cópias de uma mensagem para outras conversas. Ele fica em “Tutoriais em vídeo”, no fim da lista de ferramentas, e nas configurações, em “Ajuda e documentos”.",
+        "Os serviços de IA deixam de oferecer modelos mais antigos de tempos em tempos; a OpenAI retirou vários deles em 11 de dezembro de 2026. Se o modelo que você escolheu para o “Assistente de IA” não for mais oferecido, as configurações agora o mostram no topo da lista, em “Não está mais disponível”, com uma nota para você escolher outro. Depois que uma solicitação falhar por esse motivo, o TwoTicks busca a lista atual de modelos do serviço na próxima vez que você abrir as configurações.",
+        "Nenhuma permissão nova é necessária, e não é preciso atualizar o TwoTicks MCP."
+      ]
+    },
+    "pt-PT": {
+      "title": "Novidades do TwoTicks 1.5.1",
+      "items": [
+        "Um novo vídeo, “CC e CCO”, mostra passo a passo como enviar cópias de uma mensagem para outras conversas. Encontra-se em “Tutoriais em vídeo”, no fundo da lista de ferramentas, e nas configurações, em “Ajuda e documentos”.",
+        "Os serviços de IA deixam de disponibilizar modelos mais antigos de vez em quando; a OpenAI retirou vários deles a 11 de dezembro de 2026. Se o modelo que escolheu para o “Assistente de IA” deixar de ser disponibilizado, as configurações passam a mostrá-lo no topo da lista, em “Não está mais disponível”, com uma nota a pedir que escolha outro. Depois de um pedido falhar por este motivo, o TwoTicks obtém a lista atual de modelos do serviço da próxima vez que abrir as configurações.",
+        "Não é necessária nenhuma autorização nova, nem é preciso atualizar o TwoTicks MCP."
+      ]
+    },
+    "ru": {
+      "title": "Что нового в TwoTicks 1.5.1",
+      "items": [
+        "Новый ролик «Копия и скрытая копия» шаг за шагом показывает, как отправлять копии сообщения в другие чаты. Он находится в разделе «Видеоуроки» внизу списка инструментов, а также в настройках, в разделе «Помощь и документы».",
+        "Сервисы ИИ время от времени перестают предлагать старые модели; OpenAI отключила несколько из них 11 декабря 2026 года. Если модель, выбранная в разделе «ИИ-ассистент», больше не предлагается, настройки теперь показывают её в начале списка под заголовком «Больше не предлагается» с подсказкой выбрать другую. Если запрос не удался по этой причине, TwoTicks загружает актуальный список моделей сервиса при следующем открытии настроек.",
+        "Новое разрешение не требуется, и обновлять TwoTicks MCP не нужно."
+      ]
+    },
+    "ar": {
+      "title": "الجديد في TwoTicks 1.5.1",
+      "items": [
+        "يشرح فيلم جديد بعنوان «نسخة ونسخة مخفية» خطوة بخطوة كيفية إرسال نسخ من رسالة إلى دردشات أخرى. ستجده ضمن «دروس فيديو» في أسفل قائمة الأدوات، وفي الإعدادات ضمن «المساعدة والمستندات».",
+        "تتوقف خدمات الذكاء الاصطناعي من حين لآخر عن تقديم النماذج القديمة؛ وقد أوقفت OpenAI عددًا منها في 11 ديسمبر 2026. إذا لم يعد النموذج الذي اخترته لـ«مساعد الذكاء الاصطناعي» متوفرًا، فستعرضه الإعدادات الآن في أعلى القائمة، تحت «لم يعد متوفرًا»، مع ملاحظة تطلب منك اختيار نموذج آخر. وبعد فشل طلب لهذا السبب، يجلب TwoTicks قائمة النماذج الحالية للخدمة في المرة التالية التي تفتح فيها الإعدادات.",
+        "لا حاجة إلى إذن جديد، ولا إلى تحديث TwoTicks MCP."
+      ]
+    },
+    "hi": {
+      "title": "TwoTicks 1.5.1 में नया क्या है",
+      "items": [
+        "एक नई फ़िल्म “CC और BCC” क़दम-दर-क़दम दिखाती है कि मैसेज की कॉपी दूसरी चैट में कैसे भेजी जाती हैं। यह टूल सूची में सबसे नीचे “वीडियो ट्यूटोरियल” के अंतर्गत और सेटिंग्स में “सहायता और दस्तावेज़” के अंतर्गत है।",
+        "एआई सेवाएँ समय-समय पर पुराने मॉडल देना बंद कर देती हैं; OpenAI ने उनमें से कई को 11 दिसंबर 2026 को बंद कर दिया। अगर आपने “एआई असिस्टेंट” के लिए जो मॉडल चुना है वह अब उपलब्ध नहीं है, तो सेटिंग्स अब उसे सूची में सबसे ऊपर “अब उपलब्ध नहीं है” के अंतर्गत दिखाती हैं, साथ में एक नोट कि कोई दूसरा मॉडल चुनें। इस कारण से कोई अनुरोध विफल होने के बाद, अगली बार जब आप सेटिंग्स खोलते हैं तो TwoTicks सेवा के मॉडलों की मौजूदा सूची ले आता है।",
+        "कोई नई अनुमति नहीं चाहिए, और TwoTicks MCP को अपडेट करने की ज़रूरत नहीं है।"
+      ]
+    },
+    "id": {
+      "title": "Yang baru di TwoTicks 1.5.1",
+      "items": [
+        "Film baru, “CC dan BCC”, menunjukkan langkah demi langkah cara mengirim salinan pesan ke chat lain. Film ini ada di “Tutorial video” di bagian bawah daftar alat, dan di Setelan pada “Bantuan dan dokumen”.",
+        "Layanan AI sesekali berhenti menyediakan model lama; OpenAI menghentikan beberapa di antaranya pada 11 Desember 2026. Jika model yang Anda pilih untuk “Asisten AI” tidak lagi disediakan, Setelan kini menampilkannya di bagian atas daftar, di bawah “Tidak lagi tersedia”, disertai catatan untuk memilih model lain. Setelah permintaan gagal karena alasan ini, TwoTicks mengambil daftar model terbaru dari layanan tersebut saat berikutnya Anda membuka Setelan.",
+        "Tidak perlu izin baru, dan TwoTicks MCP tidak perlu diperbarui."
+      ]
+    }
+  }
+}

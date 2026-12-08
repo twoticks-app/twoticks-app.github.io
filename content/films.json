@@ -1,6 +1,6 @@
 {
-  "read": "2026-12-06",
-  "extensionVersion": "1.5.0",
+  "read": "2026-12-07",
+  "extensionVersion": "1.5.1",
   "films": [
     {
       "n": "01",
@@ -67,6 +67,12 @@
       "yt": "BJ1YCNMrESA",
       "s": 106,
       "title": "Write a message: To, CC, BCC"
+    },
+    {
+      "n": "18",
+      "yt": "zRHQBcsVXVA",
+      "s": 164,
+      "title": "CC and BCC"
     },
     {
       "n": "10",
